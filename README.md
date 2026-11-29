@@ -5,7 +5,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&duration=3000&pause=1000&color=77AADD&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+YOUR_NAME+%E2%98%81%EF%B8%8F;Student+%7C+Aspiring+Developer;Dreaming%2C+learning%2C+and+coding+%E2%9C%A8" />
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&duration=3000&pause=1000&color=77AADD&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Yensen+%E2%98%81%EF%B8%8F;Student+%7C+Aspiring+Developer;Dreaming%2C+learning%2C+and+coding+%E2%9C%A8" />
 
 <br/><br/>
 
@@ -27,7 +27,7 @@
 
 <img align="right" width="145" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-Hi! I'm **YOUR_NAME** 🩵
+Hi! I'm **Yensen** 🩵
 
 A student who loves technology, creativity, and discovering new things.
 
