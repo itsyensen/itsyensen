@@ -9,7 +9,7 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=VISITORS&color=9CCBEA&style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=Yensen&label=VISITORS&color=9CCBEA&style=flat-square"/>
 
 <br/><br/>
 
@@ -84,15 +84,15 @@ A student who loves technology, creativity, and discovering new things.
 
 <br/>
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=F0F8FF&title_color=6495C5&text_color=657B91&icon_color=82B5DB&border_radius=15"/>
+<img width="95%" src="https://github-readme-stats.vercel.app/api?username=Yensen&show_icons=true&hide_border=true&bg_color=F0F8FF&title_color=6495C5&text_color=657B91&icon_color=82B5DB&border_radius=15"/>
 
 <br/><br/>
 
-<img width="85%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=F0F8FF&title_color=6495C5&text_color=657B91&border_radius=15"/>
+<img width="85%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yensen&layout=compact&hide_border=true&bg_color=F0F8FF&title_color=6495C5&text_color=657B91&border_radius=15"/>
 
 <br/><br/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=F0F8FF&ring=82B5DB&fire=6495C5&currStreakLabel=6495C5&sideLabels=657B91&currStreakNum=526D82&sideNums=526D82&dates=829AB1&border_radius=15"/>
+<img width="90%" src="https://streak-stats.demolab.com?user=Yensen&hide_border=true&background=F0F8FF&ring=82B5DB&fire=6495C5&currStreakLabel=6495C5&sideLabels=657B91&currStreakNum=526D82&sideNums=526D82&dates=829AB1&border_radius=15"/>
 
 </div>
 
@@ -128,15 +128,15 @@ A student who loves technology, creativity, and discovering new things.
 
 <br/>
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/itsyensen">
 <img src="https://img.shields.io/badge/GitHub-8FB9D8?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://instagram.com/YOUR_INSTAGRAM">
+<a href="https://instagram.com/its.yensen_">
 <img src="https://img.shields.io/badge/Instagram-C0A9D9?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:itsyensen@gmail.com">
 <img src="https://img.shields.io/badge/Email-A9CDE8?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
