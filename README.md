@@ -62,12 +62,8 @@ Hello! I'm **YOUR_NAME**, a student who enjoys exploring the world of technology
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/(https://github.com/itsyensen/BarberBook)">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_1&bg_color=EBF5FF&title_color=6495C5&text_color=526D82&icon_color=75AADB&hide_border=true&border_radius=12" />
-</a>
-
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_2&bg_color=EBF5FF&title_color=6495C5&text_color=526D82&icon_color=75AADB&hide_border=true&border_radius=12" />
 </a>
 
 </div>
